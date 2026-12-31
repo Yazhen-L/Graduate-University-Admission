@@ -1,5 +1,6 @@
-streamlit
-streamlit-option-menu
+streamlit==1.46.0
+pyarrow>=7.0
+streamlit-option-menu==0.4.0
 streamlit-extras
 streamlit-aggrid
 streamlit-shadcn-ui
